@@ -37,7 +37,7 @@ app.get("/", (req, res) => {
   res.redirect("/users");
 });
 
-// Start the server
+// Start the server and Port
 app.listen(4000, () => {
-  console.log("Server is running on http://localhost:4000");
+  console.log("Server is running on this http://localhost:4000");
 });
