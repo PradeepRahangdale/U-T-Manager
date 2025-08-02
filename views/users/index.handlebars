@@ -1,0 +1,25 @@
+{{> navbar}}
+
+<h2>All Users</h2>
+<table border="1" cellpadding="8" cellspacing="0">
+  <tr>
+    <th>Name</th>
+    <th>Email</th>
+    <th>Mobile</th>
+    <th>Tasks</th>
+  </tr>
+  {{#each users}}
+  <tr>
+    <td>{{this.name}}</td>
+    <td>{{this.email}}</td>
+    <td>{{this.mobile}}</td>
+    <td>
+      {{#each this.tasks}}
+        {{this.task_name}} ({{this.task_type}})<br>
+      {{/each}}
+    </td>
+  </tr>
+  {{/each}}
+</table>
+<script src="/js/validation.js"></script>
+<hr />

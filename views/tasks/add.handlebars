@@ -1,0 +1,22 @@
+{{> navbar}}
+
+<h2>Add Task</h2>
+<form method="POST" action="/tasks/add">
+  <label>Select User:</label><br>
+  <select name="user_id" required>
+    {{#each users}}
+      <option value="{{this.id}}">{{this.name}}</option>
+    {{/each}}
+  </select><br><br>
+
+  <label>Task Name:</label><br>
+  <input type="text" name="task_name" placeholder="Task Name" required><br><br>
+
+  <label>Task Type:</label><br>
+  <select name="task_type" required>
+    <option value="Pending">Pending</option>
+    <option value="Done">Done</option>
+  </select><br><br>
+
+  <button type="submit">Add Task</button>
+</form>
